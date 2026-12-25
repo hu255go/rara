@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mis exámenes de enero</title>
+<meta name="description" content="Plan de estudio guiado para seis exámenes de primero de Física.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Lexend:wght@500;700&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<header><div class="top"><h1>Mis exámenes de enero</h1><nav id="nav"><a href="#hoy">Hoy</a><a href="#calendario">Calendario</a><a href="#temario">Temario</a></nav></div><div id="strip" class="scroll"></div></header>
+<div id="app"><main id="main"><p class="load">Preparando tu plan de hoy…</p></main>
+<aside id="chat" aria-label="Preguntas"><div class="ch"><div><b>Pregúntame</b><span id="ctx"></span></div><button type="button" id="gpt" class="b2">Abrir ChatGPT</button><button type="button" id="cx" class="b2" aria-label="Cerrar chat">Cerrar</button></div>
+<div id="msgs" aria-live="polite"></div>
+<div id="sug"></div>
+<form id="cf"><textarea id="ci" rows="2" placeholder="Escribe tu duda y te la preparo para ChatGPT o Claude" aria-label="Escribe tu mensaje"></textarea><div class="row"><button class="b1" id="cs">Preparar pregunta</button></div></form></aside></div>
+<button type="button" id="co" class="b1">Preguntar</button><div id="toast" role="status"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/marked/12.0.1/marked.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/dompurify/3.1.6/purify.min.js"></script>
+<script src="plan.js"></script><script src="parse.js"></script><script src="widgets.js"></script><script src="docs.js"></script><script src="nube.js"></script><script src="app.js"></script>
+</body></html>
